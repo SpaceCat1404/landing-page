@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { VariantType } from '../types';
 import { CONTENT } from '../constants';
 import { Button } from './ui/Button';
@@ -10,23 +10,11 @@ interface HeroProps {
 }
 
 export const Hero: React.FC<HeroProps> = ({ onDiscover, onBookPilot }) => {
-  // Internal state to toggle variant for demonstration purposes
-  const [variant, setVariant] = useState<VariantType>(VariantType.ENTERPRISE);
-  const content = CONTENT.hero[variant];
+  const content = CONTENT.hero[VariantType.ENTERPRISE];
 
   return (
     <section className="relative overflow-hidden bg-white dark:bg-gray-900 pb-16 pt-12 md:pt-20 lg:pb-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Variant Toggle (Demo Only) */}
-        <div className="absolute top-0 right-4 sm:right-8 mt-2">
-          <button 
-            onClick={() => setVariant(v => v === VariantType.ENTERPRISE ? VariantType.STARTUP : VariantType.ENTERPRISE)}
-            className="text-xs text-slate-400 dark:text-gray-500 bg-slate-100 dark:bg-gray-700 px-2 py-1 rounded hover:bg-slate-200 dark:hover:bg-gray-600 transition-colors"
-          >
-            Switch Tone: {variant}
-          </button>
-        </div>
-
         <div className="lg:grid lg:grid-cols-12 lg:gap-8">
           <div className="sm:text-center md:mx-auto md:max-w-2xl lg:col-span-6 lg:text-left">
             <span className="inline-flex items-center rounded-full bg-blue-50 dark:bg-blue-900/20 px-3 py-1 text-sm font-medium text-primary ring-1 ring-inset ring-blue-700/10 dark:ring-blue-300/20 mb-6">

@@ -62,7 +62,7 @@ function App() {
           <div className="max-w-4xl mx-auto px-4 text-center">
              <h2 className="text-2xl font-bold text-slate-900 mb-8">Trusted by product teams and early pilots</h2>
              <blockquote className="text-xl italic text-slate-600 mb-6">
-               "Working with GenExec turned a fuzzy idea into a testable demo in under a week. We validated the business case quickly and knew exactly what to build next."
+               "Working with ArmAGI turned a fuzzy idea into a testable demo in under a week. We validated the business case quickly and knew exactly what to build next."
              </blockquote>
              <div className="font-medium text-slate-900">— Product Lead, Marketplace Pilot</div>
           </div>
