@@ -21,8 +21,9 @@ export const BookPilotModal: React.FC<BookPilotModalProps> = ({ isOpen, onClose 
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    const body = `Contact Name: ${formData.contactName}\nEmail: ${formData.email}\nTiming: ${formData.timing}\nOutcome: ${formData.outcome}\nConstraints: ${formData.constraints || ''}`;
+    window.location.href = `mailto:info@armagi.co?subject=Pilot Request&body=${encodeURIComponent(body)}`;
     setIsSubmitted(true);
-    // In real app, submit to backend
   };
 
   const renderSuccess = () => (

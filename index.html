@@ -3,10 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GenAI Execution Partner</title>
+    <title>ArmAGI</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
+        darkMode: 'class',
         theme: {
           extend: {
             colors: {
@@ -28,6 +30,10 @@
       :focus-visible {
         outline: 2px solid #0057D9;
         outline-offset: 2px;
+      }
+      /* Smooth theme transitions */
+      * {
+        transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
       }
     </style>
   <script type="importmap">

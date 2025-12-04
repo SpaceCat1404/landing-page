@@ -24,6 +24,7 @@ export interface DiscoveryFormData {
 export interface PilotFormData {
   contactName: string;
   email: string;
+  phone: string;
   timing: string;
   outcome: string;
   constraints?: string;

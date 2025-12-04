@@ -9,24 +9,26 @@ import { DiscoveryFlow } from './components/DiscoveryFlow';
 import { BookPilotModal } from './components/BookPilotModal';
 import { DepthProof } from './components/DepthProof';
 import { AsymmetricAdvantage } from './components/AsymmetricAdvantage';
+import { ThemeToggle } from './src/components/ThemeToggle';
 
 function App() {
   const [isDiscoveryOpen, setDiscoveryOpen] = useState(false);
   const [isPilotOpen, setPilotOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-white font-sans text-slate-900 selection:bg-blue-100">
+    <div className="min-h-screen bg-white dark:bg-gray-900 font-sans text-slate-900 dark:text-white selection:bg-blue-100 dark:selection:bg-blue-900">
       
       {/* Header */}
-      <header className="sticky top-0 z-40 w-full bg-white/80 backdrop-blur-md border-b border-slate-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <header className="sticky top-0 z-40 w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-slate-100 dark:border-gray-700">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-32 flex items-center justify-between">
           <div className="flex items-center">
-            <div className="h-8 w-8 bg-primary rounded-lg mr-3"></div>
-            <span className="font-bold text-lg tracking-tight">GenExec</span>
+            <img src="/logo-square.png" alt="ArmAGI" className="h-24 w-24 mr-3" />
+            <span className="font-bold text-lg tracking-tight text-slate-900 dark:text-white">ArmAGI</span>
           </div>
-          <nav className="hidden md:flex space-x-8">
-            <a href="#features" className="text-sm font-medium text-slate-600 hover:text-primary">Features</a>
-            <a href="#pilot" className="text-sm font-medium text-slate-600 hover:text-primary">Pricing</a>
+          <nav className="hidden md:flex space-x-8 items-center">
+            <a href="#features" className="text-sm font-medium text-slate-600 dark:text-gray-300 hover:text-primary">Features</a>
+            <a href="#pilot" className="text-sm font-medium text-slate-600 dark:text-gray-300 hover:text-primary">Pricing</a>
+            <ThemeToggle />
             <button 
               onClick={() => setPilotOpen(true)}
               className="text-sm font-medium text-primary hover:text-blue-700"
